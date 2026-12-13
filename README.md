@@ -39,5 +39,7 @@ TUTORIALS and CODE SNIPPETS:
 
 Sounds from Freesound
 
+Font: https://not-jam.itch.io/not-jam-font-pack (Not Jam Mono Clean 16​)​
+
 Extra Theme: The game takes place at night
 
