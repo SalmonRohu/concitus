@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b0fb3sw0wdoyg"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_5s11o"]
+size = Vector2(50, 50)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ryoud"]
+points = PackedVector3Array(25.391855, 0.39674774, 25.391855, -25.391855, -0.39674774, -25.391855, -25.391855, 0.39674774, -25.391855, 25.391855, -0.39674774, -25.391855, -25.391855, -0.39674774, 25.391855, -25.391855, 0.39674774, 25.391855, 25.391855, 0.39674774, -25.391855, 25.391855, -0.39674774, 25.391855)
+
+[node name="Node3D" type="Node3D" unique_id=422090996]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2012600271]
+mesh = SubResource("PlaneMesh_5s11o")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=765702818]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D" unique_id=1057779118]
+shape = SubResource("ConvexPolygonShape3D_ryoud")

@@ -1,0 +1,237 @@
+[gd_scene format=3 uid="uid://c28bl1pfq3jbg"]
+
+[ext_resource type="FontFile" uid="uid://06kq8afie4ib" path="res://assets/Not Jam Mono Clean 16.ttf" id="1_nltto"]
+[ext_resource type="Script" uid="uid://h64ndfqbhp0l" path="res://ui.gd" id="1_y4yjw"]
+[ext_resource type="Texture2D" uid="uid://b5w1htkixmq5b" path="res://assets/untitled-pixel-art@4x.png" id="2_27fn8"]
+[ext_resource type="Script" uid="uid://dgo4olhm33fkn" path="res://heart.gd" id="2_m6e0p"]
+[ext_resource type="Script" uid="uid://byuag5xkxmlge" path="res://label.gd" id="2_n5ude"]
+[ext_resource type="Script" uid="uid://bh7u4pjhynfae" path="res://color_rect_2.gd" id="2_waa4j"]
+[ext_resource type="Texture2D" uid="uid://fe1rq38k4338" path="res://assets/chevron.png" id="4_ibotj"]
+[ext_resource type="Script" uid="uid://hf2iaigmov72" path="res://texture_rect_2.gd" id="5_n5ude"]
+[ext_resource type="AudioStream" uid="uid://c0sw6xmqwyow4" path="res://soundeffects/break.wav" id="9_ok7cu"]
+[ext_resource type="Script" uid="uid://c1t1umnif5iot" path="res://power_ups.gd" id="10_e2l4f"]
+[ext_resource type="AudioStream" uid="uid://71pog4dpw0pt" path="res://soundeffects/twinkle.wav" id="10_gs482"]
+[ext_resource type="Texture2D" uid="uid://7iiuwl04mn4w" path="res://assets/assetsEight/wind.png" id="10_irxef"]
+[ext_resource type="Texture2D" uid="uid://dnw660inxcyll" path="res://assets/assetsEight/knife.png" id="12_n5rqp"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_5s11o"]
+font = ExtResource("1_nltto")
+font_size = 30
+font_color = Color(0.9843137, 0, 0.46666667, 1)
+shadow_size = 5
+shadow_color = Color(0.39215687, 0, 0.18431373, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_7k104"]
+font = ExtResource("1_nltto")
+font_size = 30
+font_color = Color(0, 0.9843137, 0.5176471, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_73fnb"]
+font = ExtResource("1_nltto")
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_s0neq"]
+font = ExtResource("1_nltto")
+font_size = 30
+
+[sub_resource type="LabelSettings" id="LabelSettings_401o1"]
+font = ExtResource("1_nltto")
+font_size = 30
+
+[sub_resource type="LabelSettings" id="LabelSettings_gghpu"]
+font = ExtResource("1_nltto")
+font_size = 128
+
+[node name="UI" type="Control" unique_id=1134409655]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y4yjw")
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1418776929]
+z_index = 5
+layout_mode = 0
+offset_left = -476.0
+offset_top = -302.0
+offset_right = 2148.0
+offset_bottom = 1073.0
+mouse_filter = 2
+color = Color(1, 0.30588236, 0, 1)
+script = ExtResource("2_waa4j")
+
+[node name="break" type="AudioStreamPlayer" parent="ColorRect2" unique_id=858318676]
+stream = ExtResource("9_ok7cu")
+
+[node name="Label2" type="Label" parent="." unique_id=1809988820]
+z_index = 1
+texture_filter = 1
+layout_mode = 0
+offset_left = 1267.0
+offset_top = 3.0
+offset_right = 1307.0
+offset_bottom = 68.0
+text = "1
+"
+label_settings = SubResource("LabelSettings_5s11o")
+script = ExtResource("2_n5ude")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=405413344]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.055000003
+anchor_top = 0.07300001
+anchor_right = 0.055000003
+anchor_bottom = 0.07300001
+offset_left = -32.360004
+offset_top = -32.304005
+offset_right = 31.639996
+offset_bottom = 31.695995
+texture = ExtResource("2_27fn8")
+script = ExtResource("2_m6e0p")
+
+[node name="Label" type="Label" parent="." unique_id=1382187916]
+z_index = 1
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.076000005
+anchor_top = 0.063
+anchor_right = 0.076000005
+anchor_bottom = 0.063
+offset_left = 1021.448
+offset_top = -62.824
+offset_right = 1105.448
+offset_bottom = -4.8240013
+text = "Chaos"
+label_settings = SubResource("LabelSettings_7k104")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=810439210]
+z_index = -1
+texture_filter = 1
+layout_mode = 0
+offset_left = 1106.0
+offset_top = 2.0
+offset_right = 1456.0
+offset_bottom = 66.0
+color = Color(0.0627451, 0.078431375, 0.101960786, 1)
+
+[node name="chevron" type="TextureRect" parent="." unique_id=89912013]
+texture_filter = 1
+layout_mode = 0
+offset_left = 1455.0
+offset_top = 26.0
+offset_right = 1519.0
+offset_bottom = 90.0
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_ibotj")
+script = ExtResource("5_n5ude")
+
+[node name="Hints" type="Control" parent="." unique_id=602095842]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="hintsText" type="Label" parent="Hints" unique_id=1261679466]
+z_index = 1
+layout_mode = 0
+offset_left = 150.0
+offset_top = 141.0
+offset_right = 1261.0
+offset_bottom = 324.0
+text = "Test"
+label_settings = SubResource("LabelSettings_73fnb")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+uppercase = true
+
+[node name="hintsContainer" type="ColorRect" parent="Hints" unique_id=185989908]
+layout_mode = 0
+offset_left = 133.0
+offset_top = 129.0
+offset_right = 1280.0
+offset_bottom = 337.0
+color = Color(0.0627451, 0.078431375, 0.101960786, 1)
+
+[node name="twinkle" type="AudioStreamPlayer" parent="Hints" unique_id=701922686]
+stream = ExtResource("10_gs482")
+volume_db = 10.0
+pitch_scale = 0.5
+max_polyphony = 4
+
+[node name="Power Ups" type="Control" parent="." unique_id=1958593469]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("10_e2l4f")
+
+[node name="Wind" type="Control" parent="Power Ups" unique_id=61990854]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="Power Ups/Wind" unique_id=1258639158]
+texture_filter = 1
+layout_mode = 0
+offset_left = 50.0
+offset_top = 262.0
+offset_right = 90.0
+offset_bottom = 302.0
+texture = ExtResource("10_irxef")
+
+[node name="Label" type="Label" parent="Power Ups/Wind" unique_id=1220795064]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.552
+offset_left = 21.0
+offset_top = 265.0
+offset_right = 21.0
+offset_bottom = 267.91998
+text = "0
+"
+label_settings = SubResource("LabelSettings_s0neq")
+
+[node name="Boost" type="Control" parent="Power Ups" unique_id=256003887]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label3" type="Label" parent="Power Ups/Boost" unique_id=731148380]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 329.0
+offset_right = 61.0
+offset_bottom = 380.0
+text = "0"
+label_settings = SubResource("LabelSettings_401o1")
+
+[node name="TextureRect" type="TextureRect" parent="Power Ups/Boost" unique_id=2031617114]
+texture_filter = 1
+layout_mode = 0
+offset_left = 57.0
+offset_top = 327.0
+offset_right = 97.0
+offset_bottom = 367.0
+texture = ExtResource("12_n5rqp")
+
+[node name="Score" type="Control" parent="." unique_id=302890175]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Score" unique_id=767385889]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.7080002
+anchor_bottom = 1.0
+offset_left = 344.0
+offset_top = 217.0
+offset_right = 647.68
+offset_bottom = 200.0
+text = "Score"
+label_settings = SubResource("LabelSettings_gghpu")

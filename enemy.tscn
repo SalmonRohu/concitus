@@ -1,0 +1,167 @@
+[gd_scene format=3 uid="uid://cisynexw301st"]
+
+[ext_resource type="Script" uid="uid://cmsxtabujmcas" path="res://enemy.gd" id="1_7k104"]
+[ext_resource type="ArrayMesh" uid="uid://t2oplvo4npkl" path="res://assets/cone.obj" id="2_4gyqm"]
+[ext_resource type="AudioStream" uid="uid://cq2hsv621ffp1" path="res://soundeffects/splat.ogg" id="3_iifgy"]
+[ext_resource type="FontFile" uid="uid://06kq8afie4ib" path="res://assets/Not Jam Mono Clean 16.ttf" id="4_iifgy"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qi2p4"]
+albedo_color = Color(1, 0.6369184, 0.52977425, 1)
+emission_enabled = true
+emission = Color(1, 0.30588236, 0, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_s0neq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4gyqm"]
+size = Vector3(0.99886733, 0.9999998, 0.99886733)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xlvrw"]
+albedo_color = Color(1, 0.30588236, 0, 1)
+emission_enabled = true
+emission = Color(1, 0.30588236, 0, 1)
+emission_energy_multiplier = 1.4
+
+[sub_resource type="BoxMesh" id="BoxMesh_5s11o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qi2p4"]
+size = Vector3(1.2374115, 1.9243164, 3.9375086)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s0neq"]
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_5s11o"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4gyqm"]
+render_priority = 1
+transparency = 1
+albedo_color = Color(0.84705883, 0.53333336, 0.42352942, 0.69803923)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4gyqm"]
+data = PackedVector3Array(1, 1, 0, -1, 1, -1, -1, 0.8049, -0.9808, 1, 1, 0, -1, 0.8049, -0.9808, -1, 0.6173, -0.92389995, 1, 1, 0, -1, 0.6173, -0.92389995, -1, 0.44439998, -0.8315, 1, 1, 0, -1, 0.44439998, -0.8315, -1, 0.2929, -0.7071, 1, 1, 0, -1, 0.2929, -0.7071, -1, 0.16849999, -0.5556, 1, 1, 0, -1, 0.16849999, -0.5556, -1, 0.0761, -0.3827, 1, 1, 0, -1, 0.0761, -0.3827, -1, 0.019199999, -0.1951, 1, 1, 0, -1, 0.019199999, -0.1951, -1, 0, 0, 1, 1, 0, -1, 0, 0, -1, 0.019199999, 0.1951, 1, 1, 0, -1, 0.019199999, 0.1951, -1, 0.0761, 0.3827, 1, 1, 0, -1, 0.0761, 0.3827, -1, 0.16849999, 0.5556, 1, 1, 0, -1, 0.16849999, 0.5556, -1, 0.2929, 0.7071, 1, 1, 0, -1, 0.2929, 0.7071, -1, 0.44439998, 0.8314, 1, 1, 0, -1, 0.44439998, 0.8314, -1, 0.6173, 0.92389995, 1, 1, 0, -1, 0.6173, 0.92389995, -1, 0.8049, 0.9808, 1, 1, 0, -1, 0.8049, 0.9808, -1, 1, 1, 1, 1, 0, -1, 1, 1, -1, 1.1951, 0.9808, 1, 1, 0, -1, 1.1951, 0.9808, -1, 1.3827, 0.92389995, 1, 1, 0, -1, 1.3827, 0.92389995, -1, 1.5555999, 0.8314, 1, 1, 0, -1, 1.5555999, 0.8314, -1, 1.7070999, 0.7071, 1, 1, 0, -1, 1.7070999, 0.7071, -1, 1.8313999, 0.5556, 1, 1, 0, -1, 1.8313999, 0.5556, -1, 1.9239, 0.3827, 1, 1, 0, -1, 1.9239, 0.3827, -1, 1.9807999, 0.1951, 1, 1, 0, -1, 1.9807999, 0.1951, -1, 2, 0, 1, 1, 0, -1, 2, 0, -1, 1.9807999, -0.1951, 1, 1, 0, -1, 1.9807999, -0.1951, -1, 1.9239, -0.3827, 1, 1, 0, -1, 1.9239, -0.3827, -1, 1.8313999, -0.5556, 1, 1, 0, -1, 1.8313999, -0.5556, -1, 1.7070999, -0.7071, 1, 1, 0, -1, 1.7070999, -0.7071, -1, 1.5555999, -0.8315, 1, 1, 0, -1, 1.5555999, -0.8315, -1, 1.3827, -0.92389995, -1, 0.8049, -0.9808, -1, 1, -1, -1, 0.6173, -0.92389995, -1, 0.6173, -0.92389995, -1, 1, -1, -1, 0.44439998, -0.8315, -1, 0.44439998, -0.8315, -1, 1, -1, -1, 0.2929, -0.7071, -1, 0.2929, -0.7071, -1, 1, -1, -1, 0.16849999, -0.5556, -1, 0.16849999, -0.5556, -1, 1, -1, -1, 0.0761, -0.3827, -1, 0.0761, -0.3827, -1, 1, -1, -1, 0.019199999, -0.1951, -1, 0.019199999, -0.1951, -1, 1, -1, -1, 0, 0, -1, 0, 0, -1, 1, -1, -1, 0.019199999, 0.1951, -1, 0.019199999, 0.1951, -1, 1, -1, -1, 0.0761, 0.3827, -1, 0.0761, 0.3827, -1, 1, -1, -1, 0.16849999, 0.5556, -1, 0.16849999, 0.5556, -1, 1, -1, -1, 0.2929, 0.7071, -1, 0.2929, 0.7071, -1, 1, -1, -1, 0.44439998, 0.8314, -1, 0.44439998, 0.8314, -1, 1, -1, -1, 0.6173, 0.92389995, -1, 0.6173, 0.92389995, -1, 1, -1, -1, 0.8049, 0.9808, -1, 0.8049, 0.9808, -1, 1, -1, -1, 1, 1, -1, 1, 1, -1, 1, -1, -1, 1.1951, 0.9808, -1, 1.1951, 0.9808, -1, 1, -1, -1, 1.3827, 0.92389995, -1, 1.3827, 0.92389995, -1, 1, -1, -1, 1.5555999, 0.8314, -1, 1.5555999, 0.8314, -1, 1, -1, -1, 1.7070999, 0.7071, -1, 1.7070999, 0.7071, -1, 1, -1, -1, 1.8313999, 0.5556, -1, 1.8313999, 0.5556, -1, 1, -1, -1, 1.9239, 0.3827, -1, 1.9239, 0.3827, -1, 1, -1, -1, 1.9807999, 0.1951, -1, 1.9807999, 0.1951, -1, 1, -1, -1, 2, 0, -1, 2, 0, -1, 1, -1, -1, 1.9807999, -0.1951, -1, 1.9807999, -0.1951, -1, 1, -1, -1, 1.9239, -0.3827, -1, 1.9239, -0.3827, -1, 1, -1, -1, 1.8313999, -0.5556, -1, 1.8313999, -0.5556, -1, 1, -1, -1, 1.7070999, -0.7071, -1, 1.7070999, -0.7071, -1, 1, -1, -1, 1.5555999, -0.8315, -1, 1.5555999, -0.8315, -1, 1, -1, -1, 1.3827, -0.92389995, -1, 1.3827, -0.92389995, -1, 1, -1, -1, 1.1951, -0.9808, 1, 1, 0, -1, 1.3827, -0.92389995, -1, 1.1951, -0.9808, 1, 1, 0, -1, 1.1951, -0.9808, -1, 1, -1)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_3yqyl"]
+emission_shape = 1
+emission_sphere_radius = 2.0
+inherit_velocity_ratio = 0.5
+direction = Vector3(1.5, 1.5, 1.5)
+spread = 90.0
+initial_velocity_max = 40.2
+scale_min = 0.0
+scale_max = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_epg4t"]
+albedo_color = Color(0, 0, 0, 1)
+emission_enabled = true
+emission = Color(0.99999994, 0.34119385, 0.112529345, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="SphereMesh" id="SphereMesh_qi2p4"]
+material = SubResource("StandardMaterial3D_epg4t")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_epg4t"]
+lifetime_randomness = 0.37
+angle_min = 1.0728835e-05
+angle_max = 1.0728835e-05
+use_rotation_3d = true
+rotation_3d_min = Vector3(-90, -90, -90)
+rotation_3d_max = Vector3(90, 90, 90)
+inherit_velocity_ratio = 1.0
+direction = Vector3(0, 0, 0)
+spread = 84.176
+initial_velocity_max = 34.1
+scale_min = 0.0
+scale_max = 6.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3yqyl"]
+emission_enabled = true
+emission = Color(0.87571746, 0, 0.17325741, 1)
+
+[sub_resource type="TextMesh" id="TextMesh_qi2p4"]
+material = SubResource("StandardMaterial3D_3yqyl")
+text = "Boom"
+font = ExtResource("4_iifgy")
+
+[node name="Enemy" type="CharacterBody3D" unique_id=933173571]
+script = ExtResource("1_7k104")
+
+[node name="Head" type="MeshInstance3D" parent="." unique_id=162664994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.32595, 0)
+material_override = SubResource("StandardMaterial3D_qi2p4")
+mesh = SubResource("SphereMesh_s0neq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=932409042]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 2.32595, 0)
+shape = SubResource("BoxShape3D_4gyqm")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=355166472]
+transform = Transform3D(1, 0, 0, 0, 2, 0, 0, 0, 1, 0, 1, 0)
+material_override = SubResource("StandardMaterial3D_xlvrw")
+mesh = SubResource("BoxMesh_5s11o")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1765118424]
+transform = Transform3D(1.5, 0, 0, 0, 2, 0, 0, 0, 1.5, 0.008731842, 1.9243164, -0.016985178)
+shape = SubResource("BoxShape3D_qi2p4")
+
+[node name="Timer" type="Timer" parent="." unique_id=1861883046]
+process_callback = 0
+wait_time = 2.0
+autostart = true
+
+[node name="eye1" type="MeshInstance3D" parent="." unique_id=1036951195]
+transform = Transform3D(0.26, 0, 0, 0, 0.26, 0, 0, 0, 0.26, 0.41757524, 2.3757243, 0.13985896)
+material_override = SubResource("StandardMaterial3D_s0neq")
+mesh = SubResource("CapsuleMesh_5s11o")
+
+[node name="eye2" type="MeshInstance3D" parent="." unique_id=1725562726]
+transform = Transform3D(0.26, 0, 0, 0, 0.26, 0, 0, 0, 0.26, 0.41757524, 2.3757243, -0.18980777)
+material_override = SubResource("StandardMaterial3D_s0neq")
+mesh = SubResource("CapsuleMesh_5s11o")
+
+[node name="Vision" type="Area3D" parent="." unique_id=177345840]
+
+[node name="visionmeshmakeinvislater" type="MeshInstance3D" parent="Vision" unique_id=1509767234]
+transform = Transform3D(-8.709991, -2.4336598, 7.54979e-07, -2.931236, 7.231473, -2.7196107e-14, -1.3151721e-06, -3.6747244e-07, -5, 12.179916, -2.824051, 0)
+material_override = SubResource("StandardMaterial3D_4gyqm")
+cast_shadow = 0
+mesh = ExtResource("2_4gyqm")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Vision" unique_id=912179583]
+transform = Transform3D(-8.709991, -2.4336598, 7.54979e-07, -2.931236, 7.231473, -2.7196107e-14, -1.3151721e-06, -3.6747244e-07, -5, 12.179916, -2.824051, 0)
+shape = SubResource("ConcavePolygonShape3D_4gyqm")
+
+[node name="squash" type="AudioStreamPlayer" parent="." unique_id=550088691]
+stream = ExtResource("3_iifgy")
+volume_db = 5.0
+pitch_scale = 0.7
+max_polyphony = 3
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=119211063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1619263, 0)
+emitting = false
+amount = 600
+lifetime = 5.0
+one_shot = true
+speed_scale = 2.0
+explosiveness = 1.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_3yqyl")
+draw_pass_1 = SubResource("SphereMesh_qi2p4")
+
+[node name="tin" type="GPUParticles3D" parent="." unique_id=1760799203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8482666, 0.00012207031)
+emitting = false
+amount = 50
+lifetime = 5.0
+one_shot = true
+speed_scale = 2.0
+explosiveness = 1.0
+randomness = 0.4
+fixed_fps = 60
+collision_base_size = 1.0
+process_material = SubResource("ParticleProcessMaterial_epg4t")
+draw_pass_1 = SubResource("TextMesh_qi2p4")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="Vision" to="." method="_on_vision_body_entered"]
+[connection signal="finished" from="GPUParticles3D" to="." method="_on_gpu_particles_3d_finished"]
